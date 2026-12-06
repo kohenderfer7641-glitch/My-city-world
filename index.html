@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"/>
 <meta name="theme-color" content="#e9f1d8"/>
-<title>Мой город — Живой мир · Версия 0.5.2 · Три территории</title>
+<title>Мой город — Живой мир · Версия 0.6.0 · Три территории</title>
 <style>
 :root{--ink:#264232;--deep:#17422f;--cream:#fffaf0;--stroke:#ded3b6;--green:#316f43;--gold:#e4b75e;font-family:system-ui,-apple-system,Arial,sans-serif;color:var(--ink)}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#dfebd7}button,input,select{font:inherit}button{cursor:pointer;touch-action:manipulation}.app{max-width:1460px;margin:auto;padding:12px 14px 18px}.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}.brand{margin-right:auto}.brand strong{font-family:Georgia,serif;font-size:26px;white-space:nowrap;letter-spacing:-.4px}.brand small{display:block;color:#56705b;font-size:12px}.resources{display:flex;gap:7px;flex-wrap:wrap}.resource{background:rgba(255,255,255,.82);border:1px solid #d5dac6;border-radius:14px;padding:8px 12px;min-width:94px;box-shadow:0 3px 8px #2c463d12;font-size:12px}.resource b{display:block;font-size:19px;color:#213e2d}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.btn{border:1px solid var(--stroke);border-radius:13px;padding:10px 14px;background:#fff9eb;color:#2d4934;font-weight:700;box-shadow:0 2px 6px #344c3514}.btn:hover{filter:brightness(.97)}.btn.primary{background:#327346;color:white;border-color:#327346}.btn.tiny{padding:7px 10px;font-size:13px}.btn:disabled{opacity:.42;cursor:not-allowed}.world{position:relative;overflow:hidden;border-radius:22px;border:3px solid #f4efdf;box-shadow:0 18px 42px #29482b25;background:#a7d493;aspect-ratio:16/8.5;min-height:350px}.backdrop{position:absolute;inset:0;background-image:none;background-repeat:no-repeat;background-size:cover;background-position:center center;transition:transform .65s ease,filter .65s ease;will-change:transform;pointer-events:none}.world[data-scene="glade"] .backdrop{transform:scale(1.055) translateX(0)}.world[data-scene="lane"] .backdrop{transform:scale(1.30) translateX(-6.5%)}.world:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#0b352209 0%,transparent 55%,#283e231c 100%)}.scene-tag{position:absolute;left:15px;top:15px;background:#fff9eede;color:#294a36;padding:10px 14px;border:1px solid #fff9e8;border-radius:15px;box-shadow:0 2px 13px #34432f30;z-index:5;max-width:65%}.scene-tag b{display:block;font-size:16px}.scene-tag small{font-size:12px}.nav{position:absolute;top:47%;z-index:10;transform:translateY(-50%);border:2px solid #fff8e9;box-shadow:0 3px 12px #1f382c55;border-radius:50%;width:52px;height:52px;background:#5c593ccb;color:white;font-size:30px;font-weight:bold;display:grid;place-items:center;line-height:1}.nav.prev{left:12px}.nav.next{right:12px}.nav:disabled{opacity:.45}.scene-bottom{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);z-index:11;background:#fff9ebeb;color:#36563e;border:1px solid #fff9e8;border-radius:13px;padding:8px 14px;text-align:center;min-width:210px;box-shadow:0 3px 10px #263b3033;font-size:13px}.scene-bottom strong{display:block;font-size:15px}.object{position:absolute;z-index:4;filter:drop-shadow(3px 6px 6px #252d225f);animation:appear .65s ease both;transform-origin:bottom center;pointer-events:none}.object svg{display:block;width:100%;height:auto}.object.glade-house{left:37%;bottom:21%;width:clamp(105px,19%,255px)}.object.lane-house{left:14%;bottom:20%;width:clamp(105px,21%,285px)}.object.lane-school{left:61%;bottom:24%;width:clamp(115px,21%,290px)}@keyframes appear{from{opacity:0;transform:translateY(12px) scale(.91)}to{opacity:1;transform:translateY(0) scale(1)}}.footer{margin-top:11px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;color:#55725d;font-size:13px}.notice{background:#fef9eb;border:1px solid #e4dabe;padding:11px 15px;border-radius:12px;max-width:780px}.overlay{position:fixed;inset:0;background:#10271997;display:none;align-items:center;justify-content:center;z-index:40;padding:15px}.overlay.open{display:flex}.modal{width:min(560px,96vw);max-height:88vh;overflow:auto;background:#fffcf3;border:2px solid #f4e3bf;border-radius:22px;padding:21px;box-shadow:0 24px 66px #06190c66}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.modal h2{margin:0 0 8px;font-size:23px;font-family:Georgia,serif}.modal p{margin:5px 0 13px;color:#647361;font-size:14px}.close{border:0;background:#f0e9d8;border-radius:50%;width:32px;height:32px;font-size:22px}.option{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:11px 10px;margin:9px 0;border:1px solid #e4dfcd;border-radius:13px;background:#fff}.option .info{flex:1}.option small{display:block;color:#6b7568;margin-top:3px}.status{font-size:13px;color:#397349;margin:10px 0}.empty{color:#7d7a68;padding:9px}.formline{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.formline input{flex:1;min-width:140px;border:1px solid #dcd7c8;border-radius:10px;padding:10px}.formline select{padding:9px;border:1px solid #dcd7c8;border-radius:10px;background:white}.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);border-radius:13px;background:#285c38;color:#fff;padding:11px 18px;box-shadow:0 8px 26px #152b1c66;z-index:90;pointer-events:none;opacity:0;transition:opacity .2s}.toast.show{opacity:1}.hint{font-size:12px;color:#6c7768}.map-graph{display:grid;grid-template-columns:1fr 54px 1fr;align-items:center;gap:5px;margin:20px auto}.map-node{border:2px solid #c8d6b8;border-radius:14px;padding:16px 10px;background:#e6f0dc;text-align:center}.map-node.active{border-color:#3a824e;background:#d6ebcc}.map-link{text-align:center;font-size:27px;color:#76906f}.map-node small{display:block;color:#627765;margin-top:4px}@media (max-width:700px){.app{padding:9px 8px}.brand strong{font-size:20px}.top{gap:7px}.resources{width:100%;justify-content:space-between}.resource{min-width:0;flex:1;padding:6px 8px}.resource b{font-size:16px}.toolbar{gap:6px}.btn{font-size:13px;padding:8px 10px}.world{min-height:360px;aspect-ratio:4/3;border-radius:15px}.backdrop{background-size:auto 100%}.world[data-scene="lane"] .backdrop{transform:scale(1.19) translateX(-5%)}.object.glade-house{left:30%;bottom:22%;width:34%}.object.lane-house{left:6%;bottom:22%;width:36%}.object.lane-school{left:57%;bottom:24%;width:37%}.scene-tag{padding:7px 9px;max-width:73%}.scene-tag b{font-size:13px}.nav{width:43px;height:43px}.footer{font-size:12px}.notice{width:100%}}@media(prefers-reduced-motion:reduce){.backdrop,.object{transition:none;animation:none}}
 
@@ -53,17 +53,22 @@
 .map-center{font-size:26px;display:flex;justify-content:center;align-items:center;color:#719272}
 .map-tile:nth-of-type(3){grid-column:2;grid-row:2}
 @media (max-width:680px){.world{aspect-ratio:4/3;min-height:320px}.travel-controls{bottom:83px;right:8px;left:8px;justify-content:center}.travel-btn{font-size:11px;padding:7px 9px}.scene-bottom{bottom:10px;font-size:12px;padding:7px;min-width:45%}.scene-tag{max-width:74%}}
+
+/* Approved geographic layout: forward above central, school to the right */
+.approved-map{display:grid;grid-template-columns: minmax(0,1fr) 40px minmax(0,1fr);grid-template-rows:auto 26px auto;align-items:center;gap:3px;margin:12px auto;width:100%;max-width:510px}
+.approved-map .map-forward{grid-column:1;grid-row:1}.approved-map .map-up{grid-column:1;grid-row:2}.approved-map .map-glade{grid-column:1;grid-row:3}.approved-map .map-right-arrow{grid-column:2;grid-row:3}.approved-map .map-school{grid-column:3;grid-row:3}
+.approved-map .map-path{text-align:center;font-size:23px;color:#57735e;font-weight:800}.approved-map .map-tile{min-height:84px;padding:8px 7px}.approved-map .map-tile strong{font-size:13px}
 </style>
 </head>
 <body>
 <div class="app">
  <header class="top">
-  <div class="brand"><strong>🌿 Мой город · Живой мир</strong><small>Версия 0.5.2 · Три территории · Новые здания · Отдельно от основной игры</small></div>
+  <div class="brand"><strong>🌿 Мой город · Живой мир</strong><small>Версия 0.6.0 · Три территории · Утверждённый каталог фонов · Отдельно от основной игры</small></div>
   <div class="resources"><div class="resource">🏡 Дом<b id="bal-home">0</b></div><div class="resource">⚙️ Работа<b id="bal-work">0</b></div><div class="resource">🌱 Развитие<b id="bal-growth">0</b></div></div>
  </header>
  <div class="toolbar"><button class="btn primary" id="taskBtn">☑️ Задачи</button><button class="btn" id="buildBtn">🪚 Строить</button><button class="btn" id="upgradeBtn">⬆️ Улучшить</button><button class="btn" id="mapBtn">🗺️ Карта</button><button class="btn" id="backupBtn">💾 Резерв</button></div>
  <main class="world" id="world" data-scene="glade" aria-label="Прогулка по городу">
-  <img class="backdrop" id="scenePicture" src="./glade_00.webp?v=052restored" alt="Пейзаж игровой локации" draggable="false">
+  <img class="backdrop" id="scenePicture" src="./glade_00_empty.webp?v=060approved" alt="Пейзаж игровой локации" draggable="false">
   <div id="buildings"></div>
   <div class="scene-tag"><b id="sceneTitle">Начальная поляна</b><small id="sceneDescription">Лесная опушка · начало истории</small></div>
   <button class="nav prev" id="prev" hidden>‹</button><button class="nav next" id="next" hidden>›</button><div class="travel-controls"><button id="navBack" class="travel-btn" hidden>← На поляну</button><button id="navForward" class="travel-btn">↑ Прямо · К озеру</button><button id="navRight" class="travel-btn">→ Направо · Школа</button></div>
@@ -129,14 +134,15 @@ if(state.scene==='lane')state.scene='forward';
 if(!['glade','forward','right'].includes(state.scene))state.scene='glade';
 const GLADE=['glade_house','glade_house2','glade_house3'];
 const LAND={forward:{name:'Кузница у озера',cost:{work:20,growth:15}},right:{name:'Школьная опушка',cost:{home:15,growth:20}}};
+// Single source of truth: approved images named and catalogued in ASSET_CATALOG.json.
 const scenePictures={
- glade:['glade_00','glade_01','glade_02','glade_03','glade_04','glade_05','glade_06'],
- forward:{'00':'forward_00','10':'forward_10','01':'forward_01','11':'forward_11'},
- right:{'0':'school_00','1':'school_01'}
+ glade:['glade_00_empty','glade_01_wood1','glade_02_wood2','glade_03_wood3','glade_04_brick1_wood2','glade_05_brick2_wood1','glade_06_brick3'],
+ forward:{'00':'forward_00_empty','10':'forward_10_forge','01':'forward_01_stable','11':'forward_11_both'},
+ right:{'0':'school_00_empty','1':'school_01_school'}
 };
 function gladePhase(){let wood=GLADE.filter(id=>state.slots[id]>0).length,bricks=GLADE.filter(id=>state.slots[id]>=2).length;
  return Math.max(0,Math.min(6,wood+bricks));}
-const ASSET_VERSION='052restored';
+const ASSET_VERSION='060approved';
 function sceneAsset(s){let k=s==='glade'?scenePictures.glade[gladePhase()]:s==='forward'?scenePictures.forward[`${state.slots.forward_forge?1:0}${state.slots.forward_stable?1:0}`]:scenePictures.right[state.slots.right_school?'1':'0'];return './'+k+'.webp?v='+ASSET_VERSION}
 function render(){for(const k of Object.keys(state.balances))$('bal-'+k).textContent=state.balances[k];
  const info={glade:['Центральная поляна','Лесная долина · начало города'],forward:['Кузница у озера','Прямо по главной дороге · озеро и холмы ближе'],right:['Школьная опушка','Направо от поляны · продолжение леса']}[state.scene];
@@ -247,11 +253,12 @@ function importSave(raw){let x;try{x=JSON.parse(raw)}catch{return showToast('Н�
  if(!confirm('Заменить текущий прогресс данными из резервной копии?'))return;
  const d=newState();state={...d,...x};state.nextTaskId=Number(state.nextTaskId)||1;save();render();$('overlay').classList.remove('open');showToast('Копия восстановлена')}
 function mapPanel(){modal('Карта трёх территорий',`<p>Переходы согласованы по географии: прямо дорога идёт к озеру, направо — вдоль лесной опушки к школе.</p>
-<div class="world-map">
-  <button class="map-tile ${state.scene==='forward'?'active':''}" data-travel="forward"><span class="map-emoji">⚒️</span><strong>Впереди · кузница</strong><small>${state.territories.forward?'Открыто · кузница и конюшня':'Закрыто · '+price(LAND.forward.cost)}</small></button>
-  <div class="map-center"><span>↑</span><div>↗</div></div>
-  <button class="map-tile ${state.scene==='glade'?'active':''}" data-travel="glade"><span class="map-emoji">🏡</span><strong>Центральная поляна</strong><small>3 жилых дома · ${GLADE.filter(id=>state.slots[id]).length}/3 построено</small></button>
-  <button class="map-tile ${state.scene==='right'?'active':''}" data-travel="right"><span class="map-emoji">🏫</span><strong>Справа · школа</strong><small>${state.territories.right?'Открыто':'Закрыто · '+price(LAND.right.cost)}</small></button>
+<div class="approved-map">
+  <button class="map-tile map-forward ${state.scene==='forward'?'active':''}" data-travel="forward"><span class="map-emoji">⚒️</span><strong>Прямо · Кузница и конюшня</strong><small>${state.territories.forward?'Территория открыта':'🔒 '+price(LAND.forward.cost)}</small></button>
+  <div class="map-path map-up">↑</div>
+  <button class="map-tile map-glade ${state.scene==='glade'?'active':''}" data-travel="glade"><span class="map-emoji">🏡</span><strong>Центральная поляна</strong><small>Домов: ${GLADE.filter(id=>state.slots[id]).length} / 3</small></button>
+  <div class="map-path map-right-arrow">→</div>
+  <button class="map-tile map-school ${state.scene==='right'?'active':''}" data-travel="right"><span class="map-emoji">🏫</span><strong>Направо · Школа</strong><small>${state.territories.right?'Территория открыта':'🔒 '+price(LAND.right.cost)}</small></button>
 </div><div class="hint">На прогулке стрелки не обозначают свободные места. Строительство и улучшения меняют целую картинку соответствующей территории.</div>`)}
 function changeScene(s){if(s!=='glade'&&!state.territories[s]){showToast('Сначала откройте территорию в меню «Строить»');return}if(!['glade','forward','right'].includes(s))return;state.scene=s;save();render()}
 $('bottomTaskCats').addEventListener('click',e=>{const el=e.target.closest('[data-bottom-cat]');if(!el)return;bottomCategory=el.dataset.bottomCat;bottomOpen=true;renderBottomTasks()});

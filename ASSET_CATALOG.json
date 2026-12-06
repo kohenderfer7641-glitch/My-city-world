@@ -1,0 +1,112 @@
+{
+  "release": "0.6.0",
+  "storage_key": "my_city_live_world_proto_v01_separate",
+  "image_count": 13,
+  "note": "Origin filename is the specific user-supplied approved image. Do not silently substitute.",
+  "images": [
+    {
+      "file": "glade_00_empty.webp",
+      "original_upload": "064A0C61-9522-4FCE-A16F-0516B4092162.webp",
+      "territory": "Поляна",
+      "state": "Пустая поляна",
+      "pixels": "1536x864",
+      "sha256": "97243448925125c4b90c1d282ad1bfb0beb76f9e493c23ad22842e125296a44e"
+    },
+    {
+      "file": "glade_01_wood1.webp",
+      "original_upload": "66655555-6B14-46DB-89CC-FE088903CC89.webp",
+      "territory": "Поляна",
+      "state": "1 деревянный дом",
+      "pixels": "1536x864",
+      "sha256": "b074a9501ce3a3e4c952d1fa0767446a7fe3f9b637587e0be9317b2dea2e839b"
+    },
+    {
+      "file": "glade_02_wood2.webp",
+      "original_upload": "B393FD4B-8D3B-4DFF-AEAC-66DB5E01E472.webp",
+      "territory": "Поляна",
+      "state": "2 деревянных дома",
+      "pixels": "1536x864",
+      "sha256": "a85cc87f592352e4b08e8725e1c983f47312f73a64d871fda82c21092fac05a8"
+    },
+    {
+      "file": "glade_03_wood3.webp",
+      "original_upload": "A9066E4B-BC54-4FB1-B23D-D1C3266C7E03.webp",
+      "territory": "Поляна",
+      "state": "3 деревянных дома",
+      "pixels": "1536x864",
+      "sha256": "33cc120d975d06992296406c013776d183acbd05e4c3f4caa5869f0ef0d1333f"
+    },
+    {
+      "file": "glade_04_brick1_wood2.webp",
+      "original_upload": "D4CB8530-DAF9-448D-846B-E3537BFF3873.webp",
+      "territory": "Поляна",
+      "state": "1 кирпичный + 2 деревянных",
+      "pixels": "1536x864",
+      "sha256": "06671255a973566ce252491e2d0062a5f0c1ec375f8d0e7977de1d4f3ee5fce6"
+    },
+    {
+      "file": "glade_05_brick2_wood1.webp",
+      "original_upload": "402BBDD8-7CE4-4201-A1C6-4E8286F5264F.webp",
+      "territory": "Поляна",
+      "state": "2 кирпичных + 1 деревянный",
+      "pixels": "1536x864",
+      "sha256": "a58d963724c6488339ef238c088a78aa4f934f430297c15bd37806dde63e01f3"
+    },
+    {
+      "file": "glade_06_brick3.webp",
+      "original_upload": "C3D043F6-F4E6-4865-B730-32BF6ADC3DE2(1).webp",
+      "territory": "Поляна",
+      "state": "3 кирпичных дома",
+      "pixels": "1536x864",
+      "sha256": "c69bf4a6906eee66bbf33781c7c49ae5b031a22a364bd89708b36bcc08d4dd80"
+    },
+    {
+      "file": "forward_00_empty.webp",
+      "original_upload": "268BB66A-CFCE-4BC2-A9C5-3D706CAA23C8.webp",
+      "territory": "Прямо",
+      "state": "Пустая территория",
+      "pixels": "1448x1086",
+      "sha256": "47669ab2dfbe16d224fe38f17286960b67b8a314f77e72802bbad17e5ecb354e"
+    },
+    {
+      "file": "forward_10_forge.webp",
+      "original_upload": "0B2B11A2-DF36-4DE4-BA1B-E1D57DE1674D.webp",
+      "territory": "Прямо",
+      "state": "Только кузница",
+      "pixels": "1536x864",
+      "sha256": "dd2c36a03c77756d339212d08abc2452c98b2fa4741fd53e48f2be91d003b6cb"
+    },
+    {
+      "file": "forward_01_stable.webp",
+      "original_upload": "2AC193EE-8601-4A3E-AB89-B3CC2A6ADB46.webp",
+      "territory": "Прямо",
+      "state": "Только конюшня",
+      "pixels": "1536x864",
+      "sha256": "48ae370155c7aa35039e3a6f8259307c15eb47115a22e946ddbbce28ac683d9d"
+    },
+    {
+      "file": "forward_11_both.webp",
+      "original_upload": "F3A8BF8D-8A6B-41BC-8AEE-17E18D656F52.webp",
+      "territory": "Прямо",
+      "state": "Кузница и конюшня",
+      "pixels": "1536x864",
+      "sha256": "9e3c7b1408928fb20d1f3e86a66f03f585885257533e812d490581b0b78de759"
+    },
+    {
+      "file": "school_00_empty.webp",
+      "original_upload": "a_highly_detailed_colorful_photorealistic_illust.png",
+      "territory": "Справа",
+      "state": "Пустая территория",
+      "pixels": "1672x941",
+      "sha256": "27939383490df0261271c8660041eb743f7ddfd9260b86b74ea49866287b86f9"
+    },
+    {
+      "file": "school_01_school.webp",
+      "original_upload": "009CBA8B-8369-46F6-ADEA-9E9FECDA598F.webp",
+      "territory": "Справа",
+      "state": "Школа",
+      "pixels": "1536x864",
+      "sha256": "b686b7d27facd1bdc118548667b7d4617b26f34358523d9ff8b0a8cecb8fef2f"
+    }
+  ]
+}
