@@ -1,0 +1,23 @@
+{
+  "version": "0.9.0",
+  "new_assets": {
+    "left_00_empty": "a_detailed_vibrant_painted_landscape_scene_for_th.png",
+    "left_01_wood1": "a_highly_detailed_colorful_painterly_landscape_s.png",
+    "left_02_wood2": "a_detailed_richly_colored_landscape_scene_like_th.png",
+    "left_03_wood3": "a_vibrant_detailed_digital_painting_of_the_same_v.png",
+    "left_04_brick1_wood2": "a_highly_detailed_realistic_sunlit_countryside_l.png",
+    "left_05_brick2_wood1": "a_highly_detailed_realist_countryside_landscape_sc.png",
+    "left_06_brick3": "a_realistic_highly_detailed_idyllic_countryside_l.png",
+    "school_02_university": "a_highly_detailed_vibrant_storybook_realistic_il.png"
+  },
+  "left_territory_order": [
+    "left_00_empty",
+    "left_01_wood1",
+    "left_02_wood2",
+    "left_03_wood3",
+    "left_04_brick1_wood2",
+    "left_05_brick2_wood1",
+    "left_06_brick3"
+  ],
+  "note": "Road paving deferred; existing backdrop art unchanged"
+}
